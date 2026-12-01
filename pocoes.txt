@@ -1,0 +1,6 @@
+# Poções: nome;cura;quantidade inicial do treinador novo
+# cura = pontos de HP restaurados, ou 'metade' (revive: só em Pokémon desmaiado, devolve metade do HP)
+Poção;20;3
+Super Poção;50;2
+Hyper Poção;120;1
+Revive;metade;1

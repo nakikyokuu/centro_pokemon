@@ -1,0 +1,11 @@
+# Parâmetros do jogo (CHAVE=valor). O programa valida os limites de cada um.
+# TEMPO_MAX (5-60): máximo de segundos da cura no Centro Pokémon
+TEMPO_MAX=60
+# MAX_EQUIPE (1-6): Pokémon por treinador
+MAX_EQUIPE=6
+# LIMITE_FALHAS (1-10): senhas erradas seguidas antes de bloquear a conta
+LIMITE_FALHAS=3
+# BLOQUEIO_SEG (5-3600): segundos de bloqueio da conta
+BLOQUEIO_SEG=30
+# INATIVIDADE_MAX (30-3600): segundos sem digitar até a sessão expirar
+INATIVIDADE_MAX=300

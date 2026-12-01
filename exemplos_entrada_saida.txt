@@ -1,0 +1,1000 @@
+EXEMPLOS DE ENTRADA E SAÍDA - CENTRO POKÉMON
+Gerados rodando o programa de verdade (modo --rapido, sem cores). Batalhas, HP atual e sorteios
+são aleatórios, então os números mudam a cada execução. As senhas digitadas não aparecem na tela.
+
+==============================================================================
+CENÁRIO 1: Cadastro de treinador (política de senha forte e código de recuperação)
+==============================================================================
+A primeira senha é recusada (fraca). Na segunda tentativa a conta é criada, o código de
+recuperação aparece uma única vez e o treinador já entra no próprio menu.
+
+ENTRADA (o que foi digitado, em ordem):
+  2      <- opção 2: criar treinador
+  pietro
+  senha123      <- senha fraca (sem maiúscula e símbolo)
+  2
+  pietro
+  Pokemon#2026      <- senha forte
+  Pokemon#2026      <- confirmação
+  Pietro
+  (ENTER)      <- ENTER depois de anotar o código
+  0      <- 0: salvar e sair
+  0      <- 0: sair
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 2
+======================================================
+                 CRIAR NOVO TREINADOR
+======================================================
+Usuário (3-20 letras, números ou _): pietro
+Senha: mínimo 8 caracteres, com maiúscula, minúscula, número e símbolo.
+Nova senha:
+
+Senha fraca: use maiúscula, minúscula, número e símbolo.
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 2
+======================================================
+                 CRIAR NOVO TREINADOR
+======================================================
+Usuário (3-20 letras, números ou _): pietro
+Senha: mínimo 8 caracteres, com maiúscula, minúscula, número e símbolo.
+Nova senha:
+Repita a nova senha:
+Nome do treinador: Pietro
+======================================================
+                CÓDIGO DE RECUPERAÇÃO
+======================================================
+Conta criada com sucesso!
+
+   EJKK-GZCK-FVZ8-PW2R
+
+Anote em lugar seguro. Ele permite recuperar a conta se você esquecer a senha
+e não será mostrado de novo. Quem tiver o código consegue redefinir a senha.
+
+Pressione ENTER para continuar...
+======================================================
+                  TREINADOR: PIETRO
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 2: Adicionar Pokémon escolhido e aleatório, com a animação da pokébola
+==============================================================================
+Busca por parte do nome ('char' acha 3 Pokémon, busca linear), escolha do Charmeleon,
+depois um Pokémon sorteado (roleta). O HP máximo é o oficial e o HP atual é sorteado.
+Em um terminal de verdade a roleta gira e a pokébola balança e abre; aqui aparece o quadro final.
+
+ENTRADA (o que foi digitado, em ordem):
+  3      <- 3: entrar como treinador
+  pietro
+  Pokemon#2026
+  2      <- 2: adicionar
+  1      <- 1: escolher
+  char      <- parte do nome
+  2      <- 2º da lista (Charmeleon)
+  (ENTER)
+  2      <- 2: adicionar
+  2      <- 2: aleatório
+  (ENTER)
+  1      <- 1: ver equipe
+  (ENTER)
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+                  ADICIONAR POKÉMON
+======================================================
+1) Escolher  2) Aleatório: 1
+Nome (ou parte do nome) ou nº da Pokédex: char
+  1) #004 Charmander
+  2) #005 Charmeleon
+  3) #006 Charizard
+Escolha o número da lista: 2
+======================================================
+                  ESCOLHA DO POKÉMON
+======================================================
+Você escolheu Charmeleon!
+
+Vai, pokébola!
+            .--"""""""--.
+          .'             '.
+         /                 \
+
+       .  *  \  |  /  *  .
+      -- * ** ***** ** * --
+       .  *  /  |  \  *  .
+
+          '.             .'
+            '--.......--'
+
+Charmeleon, eu escolho você!
+
+  #005 Charmeleon  Fogo       [################----] 47/58
+
+Pressione ENTER para continuar...
+======================================================
+                  TREINADOR: PIETRO
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 2
+======================================================
+                  ADICIONAR POKÉMON
+======================================================
+1) Escolher  2) Aleatório: 2
+======================================================
+                  ESCOLHA DO POKÉMON
+======================================================
+Sorteando um Pokémon da Pokédex...
+  >> Exeggcute <<
+
+Vai, pokébola!
+            .--"""""""--.
+          .'             '.
+         /                 \
+
+       .  *  \  |  /  *  .
+      -- * ** ***** ** * --
+       .  *  /  |  \  *  .
+
+          '.             .'
+            '--.......--'
+
+Exeggcute, eu escolho você!
+
+  #102 Exeggcute   Planta     [###########---------] 33/60
+
+Pressione ENTER para continuar...
+======================================================
+                  TREINADOR: PIETRO
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 1
+======================================================
+                      SUA EQUIPE
+======================================================
+
+-- Ferido (2) --
+  #005 Charmeleon  Fogo       [################----] 47/58
+  #102 Exeggcute   Planta     [###########---------] 33/60
+
+Pressione ENTER para continuar...
+======================================================
+                  TREINADOR: PIETRO
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 3: Pokédex: ficha completa (busca binária) e lista por tipo
+==============================================================================
+'charmeleon' é encontrado pela busca binária (nome exato). A ficha mostra o HP oficial e as
+relações de tipo calculadas do tipos.txt. Depois, a lista dos Pokémon do tipo Fogo.
+
+ENTRADA (o que foi digitado, em ordem):
+  3
+  pietro
+  Pokemon#2026
+  4      <- 4: Pokédex
+  1      <- 1: buscar
+  charmeleon      <- nome exato
+  (ENTER)
+  2      <- 2: por tipo
+  5      <- 5º tipo da lista (Fogo)
+  (ENTER)
+  0
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+                   POKÉDEX - BUSCA
+======================================================
+Nome (ou parte do nome) ou nº da Pokédex: charmeleon
+
+#005 CHARMELEON  |  tipo Fogo
+HP base: 58   [#####---------------] 58/250
+Fraco contra:  Pedra, Terra, Água
+Resiste a:     Fada, Fogo, Gelo, Inseto, Planta
+Imune a:       -
+
+Pressione ENTER para continuar...
+======================================================
+                       POKÉDEX
+======================================================
+1) Buscar por nome ou número (ficha completa)
+2) Listar por tipo
+0) Voltar
+> 2
+======================================================
+                  POKÉDEX - POR TIPO
+======================================================
+   1) Dragão
+   2) Elétrico
+   3) Fada
+   4) Fantasma
+   5) Fogo
+   6) Gelo
+   7) Inseto
+   8) Lutador
+   9) Normal
+  10) Pedra
+  11) Planta
+  12) Psíquico
+  13) Terra
+  14) Venenoso
+  15) Água
+
+Tipo (nº): 5
+======================================================
+                    POKÉDEX - FOGO
+======================================================
+
+12 Pokémon do tipo Fogo:
+
+  #004 Charmander    #005 Charmeleon    #006 Charizard
+  #037 Vulpix        #038 Ninetales     #058 Growlithe
+  #059 Arcanine      #077 Ponyta        #078 Rapidash
+  #126 Magmar        #136 Flareon       #146 Moltres
+
+Pressione ENTER para continuar...
+======================================================
+                       POKÉDEX
+======================================================
+1) Buscar por nome ou número (ficha completa)
+2) Listar por tipo
+0) Voltar
+> 0
+======================================================
+                  TREINADOR: PIETRO
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 4: Ordenação da equipe (Insertion Sort) por HP atual, decrescente
+==============================================================================
+A conta do Ash (criada na versão antiga) é migrada para a criptografia nova no 1º login e o
+código de recuperação é mostrado. Depois a equipe é ordenada pelo HP atual, do maior para o menor.
+
+ENTRADA (o que foi digitado, em ordem):
+  3
+  ash
+  Pikachu#025
+  (ENTER)
+  3      <- 3: ordenar
+  2      <- 2: por HP atual
+  s      <- s: decrescente
+  (ENTER)
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 3
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: ash
+Senha:
+======================================================
+                CÓDIGO DE RECUPERAÇÃO
+======================================================
+Sua conta foi atualizada para a criptografia nova (scrypt + envelope).
+
+   55RA-UWFC-K3KG-47U6
+
+Anote em lugar seguro. Ele permite recuperar a conta se você esquecer a senha
+e não será mostrado de novo. Quem tiver o código consegue redefinir a senha.
+
+Pressione ENTER para continuar...
+======================================================
+                    TREINADOR: ASH
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 3
+======================================================
+                    ORDENAR EQUIPE
+======================================================
+Ordenar por 1) Nome  2) HP atual  3) Nº Pokédex: 2
+Ordem decrescente? (s/n): s
+
+  #006 Charizard   Fogo       [###########---------] 43/78
+  #001 Bulbasaur   Planta     [#########-----------] 21/45
+  #007 Squirtle    Água       [##########----------] 21/44
+  #025 Pikachu     Elétrico   [###########---------] 19/35
+  #012 Butterfree  Inseto     [#####---------------] 16/60
+  #018 Pidgeot     Normal     [##------------------] 7/83
+
+Pressione ENTER para continuar...
+======================================================
+                    TREINADOR: ASH
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 5: Batalha contra um Pokémon selvagem sorteado da Pokédex
+==============================================================================
+O treinador escolhe quem luta (só aparecem os que não estão desmaiados). O adversário e os golpes
+são aleatórios, a vantagem de tipo pesa no dano, e no fim aparece quem venceu e quanto HP o seu
+Pokémon perdeu. Se vencer, pode tentar capturar.
+
+ENTRADA (o que foi digitado, em ordem):
+  3
+  misty
+  Staryu#120
+  (ENTER)      <- ENTER depois do código (conta antiga migrada)
+  5      <- 5: batalhar
+  1      <- 1º Pokémon da lista
+  s      <- s: tentar capturar
+  (ENTER)
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+Quem vai lutar?
+
+  1) #120 Staryu      Água       [##############------] 21/30
+  2) #121 Starmie     Água       [##################--] 55/60
+  3) #054 Psyduck     Água       [##############------] 34/50
+  4) #116 Horsea      Água       [###################-] 29/30
+
+Pokémon (nº): 1
+======================================================
+                       BATALHA
+======================================================
+
+Seu Staryu (Água, HP 21/30) encontrou um Dratini selvagem (Dragão, HP 25/41)!
+Desvantagem de tipo... Água não é muito efetivo contra Dragão.
+
+  Rodada 1: Staryu causou 3 | Dratini causou 5               (seu HP: 16 | HP dele: 22)
+  Rodada 2: Staryu causou 6 | Dratini errou!                 (seu HP: 16 | HP dele: 16)
+  Rodada 3: Staryu causou 8 | Dratini errou!                 (seu HP: 16 | HP dele: 8)
+  Rodada 4: Staryu causou 7 | Dratini causou 10              (seu HP: 6 | HP dele: 1)
+  Rodada 5: Staryu causou 4 | -                              (seu HP: 6 | HP dele: 0)
+
+Staryu venceu! O Dratini desmaiou. Perdeu 15 de HP (21 -> 6).
+
+Tentar capturar o Dratini? (chance de 76%) (s/n): s
+
+Vai, pokébola!
+            .--"""""""--.
+          .'             '.
+         /                 \
+        |                   |
+        |-------.   .-------|
+        |       ( o )       |
+        |-------'   '-------|
+         \                 /
+          '.             .'
+            '--.......--'
+
+Gotcha! Dratini foi capturado!
+
+  #147 Dratini     Dragão     [#######-------------] 15/41
+
+Pressione ENTER para continuar...
+======================================================
+                   TREINADOR: MISTY
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 6: Centro Pokémon: fila por urgência, poção, Chansey cantando e cura com tempo limitado
+==============================================================================
+A fila (lista 2) é ordenada pela % de vida, do mais grave para o mais leve. Uma Super Poção é usada
+no 1º da fila, a Chansey canta (som de verdade no computador) e a cura total leva no máximo 60 s.
+
+ENTRADA (o que foi digitado, em ordem):
+  3
+  misty
+  Staryu#120
+  6      <- 6: Centro Pokémon
+  s      <- s: usar poção
+  1      <- no 1º da fila
+  2      <- 2: Super Poção
+  n      <- n: não usar mais
+  s      <- s: Chansey canta
+  (ENTER)
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+         CENTRO POKÉMON - FILA DE ATENDIMENTO
+======================================================
+Enfermeira Joy: Bem-vindo! Mais urgentes primeiro:
+
+  1) #120 Staryu      Água       [####----------------] 6/30  [Crítico]
+  2) #147 Dratini     Dragão     [#######-------------] 15/41  [Ferido]
+  3) #054 Psyduck     Água       [##############------] 34/50  [Ferido]
+  4) #121 Starmie     Água       [##################--] 55/60  [Ferido]
+  5) #116 Horsea      Água       [###################-] 29/30  [Ferido]
+
+Suas poções: Poção x3, Super Poção x2, Hyper Poção x1, Revive x1
+
+Usar uma poção? (s/n): s
+Em qual Pokémon (nº)? 1
+  1) Poção (x3)
+  2) Super Poção (x2)
+  3) Hyper Poção (x1)
+  4) Revive (x1)
+Qual poção (nº)? 2
+
+Super Poção usada em Staryu!
+======================================================
+         CENTRO POKÉMON - FILA DE ATENDIMENTO
+======================================================
+Enfermeira Joy: Bem-vindo! Mais urgentes primeiro:
+
+  1) #120 Staryu      Água       [####################] 30/30  [Saudável]
+  2) #147 Dratini     Dragão     [#######-------------] 15/41  [Ferido]
+  3) #054 Psyduck     Água       [##############------] 34/50  [Ferido]
+  4) #121 Starmie     Água       [##################--] 55/60  [Ferido]
+  5) #116 Horsea      Água       [###################-] 29/30  [Ferido]
+
+Suas poções: Poção x3, Super Poção x1, Hyper Poção x1, Revive x1
+
+Usar uma poção? (s/n): n
+
+A Chansey canta enquanto você espera? (s/n): s
+======================================================
+               CENTRO POKÉMON - CURANDO
+======================================================
+Tempo estimado de cura: 19 segundos.
+Chansey está cantando... (aumente o volume!)
+
+Curando Dratini...
+
+  [####################] 41/41  OK!
+
+Curando Psyduck...
+
+  [####################] 50/50  OK!
+
+Curando Starmie...
+
+  [####################] 60/60  OK!
+
+Curando Horsea...
+
+  [####################] 30/30  OK!
+======================================================
+                ATENDIMENTO CONCLUÍDO
+======================================================
+Enfermeira Joy: Seus Pokémon estão totalmente curados! Volte sempre!
+
+        .--"""""""--.
+      .'             '.
+     /                 \
+    |                   |
+    |-------.   .-------|
+    |       ( o )       |
+    |-------'   '-------|
+     \                 /
+      '.             .'
+        '--.......--'
+
+Pressione ENTER para continuar...
+======================================================
+                   TREINADOR: MISTY
+======================================================
+1) Ver equipe
+2) Adicionar Pokémon
+3) Ordenar equipe
+4) Pokédex
+5) Batalhar
+6) Ir ao Centro Pokémon
+7) Conta e segurança
+0) Salvar e sair
+> 0
+
+Dados salvos com criptografia. Até a próxima!
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 7: Login errado, usuário inexistente e bloqueio da conta
+==============================================================================
+Senha errada e usuário que não existe recebem a MESMA mensagem (não revela quem existe).
+Na 3ª falha seguida a conta fica bloqueada por 30 s, mesmo se fechar o programa.
+
+ENTRADA (o que foi digitado, em ordem):
+  3
+  brock
+  Errada#111      <- senha errada
+  3
+  naoexiste      <- usuário inexistente
+  Errada#111
+  3
+  brock
+  Errada#222
+  3
+  brock
+  Errada#333      <- 3ª falha do brock
+  3
+  brock      <- tenta de novo
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: brock
+Senha:
+
+Credenciais incorretas. Tentativas restantes: 2
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 3
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: naoexiste
+Senha:
+
+Credenciais incorretas. Tentativas restantes: 2
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 3
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: brock
+Senha:
+
+Credenciais incorretas. Tentativas restantes: 1
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 3
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: brock
+Senha:
+
+Muitas tentativas. Acesso bloqueado por 30s.
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 3
+======================================================
+                  LOGIN DE TREINADOR
+======================================================
+Usuário: brock
+
+Conta bloqueada por excesso de tentativas. Aguarde 27s.
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 8: Esqueci minha senha: código de recuperação errado
+==============================================================================
+O código de recuperação também tem limite de tentativas. (Com o código certo, a pessoa define
+uma senha nova e recebe um código novo; o antigo deixa de valer.)
+
+ENTRADA (o que foi digitado, em ordem):
+  4      <- 4: esqueci minha senha
+  brock
+  AAAA-BBBB-CCCC-DDDD      <- código errado
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+                 ESQUECI MINHA SENHA
+======================================================
+Usuário: brock
+Código de recuperação (XXXX-XXXX-XXXX-XXXX):
+
+Credenciais incorretas. Tentativas restantes: 2
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 9: Área da Enfermeira Joy: histórico, batalhas, auditoria e integridade
+==============================================================================
+A enfermeira vê só os registros e os nomes dos treinadores (os dados deles são criptografados).
+A opção 6 refaz a corrente de HMAC da auditoria e confere os selos dos arquivos de dados.
+
+ENTRADA (o que foi digitado, em ordem):
+  1      <- 1: Enfermeira Joy
+  Chansey#113
+  1      <- 1: atendimentos
+  (ENTER)
+  4      <- 4: batalhas
+  (ENTER)
+  5      <- 5: auditoria
+  (ENTER)
+  6      <- 6: integridade
+  (ENTER)
+  0
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+(... telas anteriores omitidas ...)
+======================================================
+                    ENFERMEIRA JOY
+======================================================
+1) Histórico de atendimentos
+2) Buscar atendimentos por treinador
+3) Treinadores cadastrados
+4) Histórico de batalhas
+5) Auditoria de segurança (últimos registros)
+6) Verificar integridade (auditoria e arquivos de dados)
+0) Sair
+> 1
+======================================================
+              HISTÓRICO DE ATENDIMENTOS
+======================================================
+
+  21/11/2026 19:08 | Misty      | 5 Pokémon | 1 poção(ões) | 19s
+
+Pressione ENTER para continuar...
+======================================================
+                    ENFERMEIRA JOY
+======================================================
+1) Histórico de atendimentos
+2) Buscar atendimentos por treinador
+3) Treinadores cadastrados
+4) Histórico de batalhas
+5) Auditoria de segurança (últimos registros)
+6) Verificar integridade (auditoria e arquivos de dados)
+0) Sair
+> 4
+======================================================
+                HISTÓRICO DE BATALHAS
+======================================================
+
+  21/11/2026 19:08 | Misty      | Staryu x Dratini | venceu | -15 HP | capturou: sim
+
+Pressione ENTER para continuar...
+======================================================
+                    ENFERMEIRA JOY
+======================================================
+1) Histórico de atendimentos
+2) Buscar atendimentos por treinador
+3) Treinadores cadastrados
+4) Histórico de batalhas
+5) Auditoria de segurança (últimos registros)
+6) Verificar integridade (auditoria e arquivos de dados)
+0) Sair
+> 5
+======================================================
+                AUDITORIA DE SEGURANÇA
+======================================================
+
+  21/11/2026 19:07:54 | CONTA_MIGRADA          | ash          | -
+  21/11/2026 19:07:54 | LOGOUT                 | ash          | -
+  21/11/2026 19:08:33 | LOGIN_OK               | misty        | -
+  21/11/2026 19:08:33 | CONTA_MIGRADA          | misty        | -
+  21/11/2026 19:08:33 | LOGOUT                 | misty        | -
+  21/11/2026 19:08:35 | LOGIN_OK               | misty        | -
+  21/11/2026 19:08:38 | ATENDIMENTO            | misty        | 5 Pokémon, 1 poção(ões)
+  21/11/2026 19:08:38 | LOGOUT                 | misty        | -
+  21/11/2026 19:08:40 | LOGIN_FALHA            | brock        | -
+  21/11/2026 19:08:43 | LOGIN_FALHA            | naoexiste    | -
+  21/11/2026 19:08:47 | LOGIN_FALHA            | brock        | -
+  21/11/2026 19:08:50 | BLOQUEIO               | brock        | 30s
+  21/11/2026 19:08:50 | LOGIN_FALHA            | brock        | -
+  21/11/2026 19:08:56 | LOGIN_FALHA            | brock        | -
+  21/11/2026 19:09:00 | LOGIN_OK               | enfermeira   | senha
+
+Pressione ENTER para continuar...
+======================================================
+                    ENFERMEIRA JOY
+======================================================
+1) Histórico de atendimentos
+2) Buscar atendimentos por treinador
+3) Treinadores cadastrados
+4) Histórico de batalhas
+5) Auditoria de segurança (últimos registros)
+6) Verificar integridade (auditoria e arquivos de dados)
+0) Sair
+> 6
+======================================================
+              VERIFICAÇÃO DE INTEGRIDADE
+======================================================
+
+Auditoria OK: 23 registros, corrente de HMAC íntegra.
+Arquivos de dados OK: pokemon_gen1, tipos, pocoes e config íntegros.
+
+Pressione ENTER para continuar...
+======================================================
+                    ENFERMEIRA JOY
+======================================================
+1) Histórico de atendimentos
+2) Buscar atendimentos por treinador
+3) Treinadores cadastrados
+4) Histórico de batalhas
+5) Auditoria de segurança (últimos registros)
+6) Verificar integridade (auditoria e arquivos de dados)
+0) Sair
+> 0
+======================================================
+                CENTRO POKÉMON - LOGIN
+======================================================
+1) Enfermeira Joy
+2) Criar novo treinador
+3) Entrar como treinador (Ash, Misty, Brock ou o seu)
+4) Esqueci minha senha (código de recuperação)
+0) Sair
+
+Contas de demonstração e senhas: veja o LEIAME.txt
+> 0
+Obrigado por visitar o Centro Pokémon!
+
+
+==============================================================================
+CENÁRIO 10: Arquivo de dados alterado por fora do programa (HP do Charmeleon trocado para 999)
+==============================================================================
+O selo (HMAC) do pokemon_gen1.txt não confere e o programa se recusa a abrir (falha fechada).
+
+ENTRADA (o que foi digitado, em ordem):
+  0
+
+SAÍDA (telas do programa; cada linha de ===== é uma tela nova, com o terminal limpo):
+
+ALERTA DE SEGURANÇA: arquivo(s) de dados alterado(s): pokemon_gen1.txt
+Se a mudança foi legítima, a enfermeira autoriza com:
+    python centro_pokemon.py --atualizar-integridade
+Caso contrário, restaure o arquivo original.
+
+
+==============================================================================
+CENÁRIO 11: Testes automáticos
+==============================================================================
+ENTRADA:
+  python -m unittest
+
+SAÍDA:
+
+----------------------------------------------------------------------
+Ran 70 tests in 3.168s
+
+OK
+
+(Com 'python -m unittest -v' aparece o nome de cada teste. Os testes cobrem ordenação, busca
+binária, importação dos txt, criptografia, contas, política de senha, TOTP com os vetores
+oficiais da RFC 6238, bloqueio, auditoria, integridade, batalha, poções e tempo de cura.)

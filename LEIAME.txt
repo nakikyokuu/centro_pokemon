@@ -1,0 +1,111 @@
+CENTRO POKÉMON - LEIAME
+=======================
+
+COMO RODAR (menos de 1 minuto de preparo)
+  1. Deixe TODOS os arquivos na mesma pasta.
+  2. Abra o terminal nessa pasta e rode:      python centro_pokemon.py
+  Precisa só do Python 3.8 ou mais novo. Não instala nada.
+
+  Outros comandos:
+    python centro_pokemon.py --rapido                  esperas 20x mais curtas (para ensaiar)
+    python centro_pokemon.py --demo                    demonstração guiada de uns 2 minutos (ENTER avança)
+    python -m unittest -v                              testes automáticos (70 testes)
+    python centro_pokemon.py --senha-enfermeira        cria ou troca a senha da enfermeira
+    python centro_pokemon.py --ativar-2fa              liga o código de 6 dígitos (app autenticador)
+    python centro_pokemon.py --atualizar-integridade   autoriza uma mudança legítima nos arquivos de dados
+
+ATUALIZANDO A PARTIR DA VERSÃO ANTERIOR
+  - Copie todos os arquivos do pacote para a pasta do projeto (o centro_pokemon.py antigo é substituído).
+  - NÃO apague o seu treinadores.txt: as contas antigas (ash, misty, brock e as criadas pelo grupo,
+    como a gsp) continuam funcionando. No primeiro login cada conta é convertida para a criptografia
+    nova e o programa mostra um código de recuperação. Anote o código.
+  - O enfermeira.txt do pacote resolve o erro "not enough values to unpack". Também dá para gerar um
+    novo com: python centro_pokemon.py --senha-enfermeira
+  - Na primeira execução são criados: integridade.txt, chave_auditoria.key, batalhas.txt e a pasta
+    backups/. A auditoria antiga é guardada como auditoria_legado_<data>.txt.
+
+CONTAS DE DEMONSTRAÇÃO E SENHAS
+  Enfermeira Joy (opção 1 do login)
+    senha: Chansey#113
+
+  Treinador ash (opção 3 do login)
+    usuário: ash      senha: Pikachu#025
+
+  Treinador misty (opção 3 do login)
+    usuário: misty    senha: Staryu#120
+
+  Treinador brock (opção 3 do login)
+    usuário: brock    senha: Onix#095
+
+  Para criar o seu: opção 2 do login. A senha precisa ter 8+ caracteres, maiúscula, minúscula,
+  número e símbolo, e não pode conter o nome de usuário.
+  Atenção: em um sistema real, nunca deixe senhas escritas em um arquivo. Isto existe só para a
+  demonstração.
+
+MÓDULOS (CÓDIGO-FONTE)
+  centro_pokemon.py   menus, login, cadastro, recuperação de senha e comandos especiais
+  dados.py            importação dos txt, configuração, treinadores, backups e registros
+  seguranca.py        criptografia, senhas, bloqueio, auditoria, integridade e 2FA
+  interface.py        tela limpa, cores, efeito de digitação e animações
+  jogo.py             equipe, Pokédex, batalha, captura e Centro Pokémon
+  algoritmos.py       ordenação (insertion sort) e busca binária, feitas à mão
+  som.py              canto da Chansey (gera e toca um arquivo WAV)
+  demo.py             roteiro da demonstração
+  test_centro_pokemon.py  testes automáticos
+
+ARQUIVOS DE DADOS (O PROGRAMA SÓ IMPORTA, NADA FICA ESCRITO NO CÓDIGO)
+  pokemon_gen1.txt    nº;nome;tipo;HP oficial (151 Pokémon da 1ª geração)
+  tipos.txt           atacante;defensor;multiplicador (tabela de efetividade dos tipos)
+  pocoes.txt          nome;cura;quantidade inicial
+  config.txt          tempo máximo de cura, tamanho da equipe, bloqueio e inatividade
+  enfermeira.txt      hash da senha da enfermeira (nunca a senha). NÃO edite à mão.
+  treinadores.txt     contas dos treinadores, criptografadas
+  Criados sozinhos: historico.txt, batalhas.txt, auditoria.txt, bloqueios.txt, integridade.txt,
+  chave_auditoria.key e backups/.
+
+  Se alguém mudar pokemon_gen1.txt, tipos.txt, pocoes.txt ou config.txt por fora do programa, ele
+  não abre (falha fechada). Se a mudança foi de propósito, autorize com --atualizar-integridade.
+
+O QUE O TREINADOR PODE FAZER
+  - Adicionar Pokémon escolhido (por nome, parte do nome ou número) ou sorteado, com roleta,
+    pokébola abrindo e "Pikachu, eu escolho você!"
+  - Ver a equipe separada por estado (Desmaiado, Crítico, Ferido, Saudável), com cores
+  - Ordenar a equipe por nome, HP atual ou número
+  - Pokédex: ficha de cada Pokémon (HP, fraquezas, resistências, imunidades) e lista por tipo
+  - Batalhar contra um Pokémon selvagem sorteado: vantagem de tipo, golpes que erram, críticos,
+    resultado (venceu, perdeu ou empate), HP perdido e chance de captura se vencer
+  - Centro Pokémon: fila por urgência, poções, Chansey cantando (som de verdade) e cura de no
+    máximo 1 minuto, terminando com a pokébola desenhada
+  - Trocar a senha e gerar um novo código de recuperação
+
+SEGURANÇA APLICADA
+  - Criptografia em envelope: os dados de cada treinador são cifrados com uma chave aleatória,
+    que fica guardada duas vezes: protegida pela senha e protegida pelo código de recuperação
+  - scrypt para transformar senhas em chaves e hashes (exige muita memória, dificulta força bruta)
+  - Criptografia autenticada (cifra + HMAC): senha errada ou arquivo adulterado não abrem
+  - Política de senha forte e validação do nome de usuário
+  - Bloqueio de conta após 3 erros (30 s), mesmo se fechar o programa, e atraso a cada erro
+  - Mesma mensagem e tempo parecido para usuário inexistente e senha errada
+  - Código de recuperação de uso único (ao usar, um novo é gerado)
+  - 2FA opcional da enfermeira (TOTP, compatível com Google Authenticator, Authy e Microsoft
+    Authenticator), com o segredo cifrado pela senha dela
+  - Controle de acesso: a enfermeira vê registros e nomes, nunca os dados dos treinadores
+  - Auditoria em corrente de HMAC com chave separada: alterar ou apagar uma linha é detectado
+  - Selos de integridade dos arquivos de dados
+  - Sessão expira após 5 minutos sem digitar
+  - Backup automático do treinadores.txt a cada login (guarda os 5 mais recentes)
+  - Gravação atômica dos arquivos e permissão só para o dono (Linux/Mac)
+  - Migração automática das contas e do hash da enfermeira das versões antigas
+
+  Limites que vale citar no relatório:
+  - A cifra é didática, feita só com a biblioteca padrão. Em produção, use AES-GCM ou Fernet
+    (biblioteca cryptography).
+  - O chave_auditoria.key fica na pasta do projeto por praticidade. O ideal é guardá-la fora,
+    na variável de ambiente CENTRO_POKEMON_CHAVE; quem tem acesso à chave consegue refazer a
+    auditoria. Não compartilhe esse arquivo.
+  - Na batalha, a tabela oficial de tipos (x2 e x0,5) é suavizada para x1,41 e x0,71, para a
+    vantagem pesar sem decidir a luta sozinha. Imunidade (x0) continua valendo.
+
+SOM
+  A Chansey canta de verdade: o programa gera uma melodia (WAV) e toca no player do sistema
+  (Windows, Mac ou Linux). Aumente o volume antes de apresentar.
